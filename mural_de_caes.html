@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Mural de Cães</title>
+
+    <style>
+       
+        img {
+            width: 250px; 
+            height: auto;
+            display: block;
+            margin-bottom: 20px;
+        }
+    </style>
+</head>
+<body>
+
+    
+    <p id="dataHora"></p>
+    <p style="text-align:center;">Mural de Cães</p>
+
+    <h1>Mural - Encontre aqui cães desaparecidos</h1>
+
+    <p>
+        <b>BEAGLE</b>, desapareceu de casa a 2 dias, Por favor ajudem. Ele precisa de medicamentos contínuos ele é Cardíaco.
+        Desapareceu prox. Metrô Paulista. Atende pelo nome de Toby....
+        Entrar em contato com 7777-7777 - Rose
+    </p>
+
+    <img src="Imagens/beagle.jpg" alt="Beagle desaparecido">
+
+    <p>
+        <b>BULL</b> - Cachorro encontrado na Lapa - SP, muito dócil, estava muito assustado.
+        Contato com Fábio - 8888-9999
+    </p>
+
+    <img src="Imagens/bull.jpeg" alt="Bull encontrado">
+
+    <p>
+        <b>COLLIE</b> - Perdi um cão dia 28 na rua Julia Rica as 17:00h, ele esta na minha família ha 4 onze anos.
+        Obrigado! Contato com Luis - 7788-9999
+    </p>
+
+    
+    <img src="Imagens/collie.jpg" alt="Collie desaparecido">
+
+    <h2>
+        Atendimento: atendimento@desaparecidos.com - (0XX) 99999-9999 / (0XX) 88888-8888
+    </h2>
+
+    <br>
+    <a href="index.html">Voltar ao menu</a>
+
+    <script>
+        function atualizarDataHora() {
+            const agora = new Date();
+
+            const data = agora.toLocaleDateString('pt-BR');
+            const hora = agora.toLocaleTimeString('pt-BR', {
+                hour: '2-digit',
+                minute: '2-digit'
+            });
+
+            document.getElementById("dataHora").innerHTML = data + ", " + hora;
+        }
+
+        atualizarDataHora();
+        setInterval(atualizarDataHora, 1000); 
+    </script>
+
+</body>
+</html>

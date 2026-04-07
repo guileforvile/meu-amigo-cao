@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Menu Exercícios</title>
+</head>
+<body>
+
+    <p id="dataHora"></p> 
+
+    <h1>Menu Exercícios</h1>
+
+    <ul>
+        <li><a href="curriculo.html">Currículo</a></li>
+        <li><a href="mural_de_caes.html">Mural de cães</a></li>
+        <li><a href="cursos.html">Cursos</a></li>
+        <li><a href="cadastro.html">Cadastro</a></li>
+    </ul>
+
+    <script>
+        function atualizarDataHora() {
+            const agora = new Date();
+
+            const data = agora.toLocaleDateString('pt-BR');
+            const hora = agora.toLocaleTimeString('pt-BR', {
+                hour: '2-digit',
+                minute: '2-digit'
+            });
+
+            document.getElementById("dataHora").innerHTML = data + ", " + hora;
+        }
+
+        atualizarDataHora(); 
+        setInterval(atualizarDataHora, 1000); 
+    </script>
+
+</body>
+</html>

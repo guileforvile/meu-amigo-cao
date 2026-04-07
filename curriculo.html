@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Currículo</title>
+</head>
+<body>
+
+  
+    <p id="dataHora"></p>
+   <h1 style="text-align: center;">Currículo</h1>
+
+   
+    <ul>
+        <li> Rua Agenor Lino de Oliveira 290</li>
+        <li>São José dos Pinhais</li>
+        <li> (41)9 9999-9999 </li>
+        <li> guile.forvile@gmail.com </li>
+    </ul>
+
+    
+    <h1>Guilherme Herrera Forvile</h1>
+
+    <hr>
+
+    <h2>OBJETIVO:</h2>
+    <p>
+    Atuar na área de Qualidade, aplicando conhecimentos técnicos e experiência prática como Inspetor e Analista da Qualidade, contribuindo para a melhoria contínua dos processos produtivos, garantia da conformidade dos produtos e aumento da eficiência operacional.
+    </p>
+
+    <hr>
+
+    <h2>HABILIDADES & COMPETÊNCIAS</h2>
+
+    <ul>
+    <li>Controle de Qualidade em processos industriais</li>
+    <li>Inspeção de peças e produtos (visual, dimensional e funcional)</li>
+    <li>Leitura e interpretação de desenhos técnicos</li>
+    <li>Aplicação de Ferramentas da Qualidade (5S, Ishikawa, PDCA, etc.)</li>
+    <li>Elaboração de relatórios técnicos e análise de não conformidades</li>
+    <li>Acompanhamento de processos produtivos e identificação de melhorias</li>
+    <li>Conhecimento em normas e procedimentos de Qualidade</li>
+    <li>Organização e atenção aos detalhes</li>
+    <li>Facilidade com sistemas e registros de dados</li>
+</ul>
+   
+    
+
+    <hr>
+
+    <h2>EXPERIÊNCIA</h2>
+
+    <ul>
+  
+        <li>Comp Laser - De: 15/03/2025 - Atualmente </li>
+        <li> Focus Industria de Plastico - De: 02/02/2022 Até 20/03/2024</li>
+        <li> Transmoreno Transportes - De: 18/12/2018 Até 15/01/2024  </li>
+    </ul>
+
+    <hr>
+
+    <h2>EDUCAÇÃO</h2>
+
+    <ul> 
+        <li> UniSenai - Curitiba - Engenharia de Software - 3° Período</li>
+        <li> TecPuc - Curitiba - Técnico em Qualidade - Concluido em Dezembro de 2014 </li>
+        <li> Colégio Estadual Pio Lanteri - Curitiba - Concluido em 2009</li>
+    </ul>
+
+    <hr>
+
+    
+    <h2>COMUNICAÇÃO</h2>
+
+    <p>
+        Boa comunicação verbal e escrita, com facilidade para transmitir informações técnicas de forma clara e objetiva, auxiliar equipes operacionais e colaborar com diferentes setores da empresa, garantindo o alinhamento dos processos de qualidade.
+    </p>
+
+    <hr>
+
+    <h2>REFERÊNCIAS</h2>
+
+    <ul>
+        <li>Alcione, Coordenador de Qualidade, CompLaser.</li>
+        <li>Ana Paula, Coordenadora de Qualidade, Focus Técnologia em Plásticos</li>
+        <li>Leandro Oliveira, Gerente de Qualidade, Transmoreno Transportes</li>
+    </ul>
+   
+
+    <hr>
+
+  
+    <a href="index.html">Voltar ao menu</a>
+
+    <script>
+        function atualizarDataHora() {
+            const agora = new Date();
+
+            const data = agora.toLocaleDateString('pt-BR');
+            const hora = agora.toLocaleTimeString('pt-BR', {
+                hour: '2-digit',
+                minute: '2-digit'
+            });
+
+            document.getElementById("dataHora").innerHTML = data + ", " + hora;
+        }
+
+        atualizarDataHora();
+        setInterval(atualizarDataHora, 1000); 
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Cadastro de Cliente</title>
+
+</head>
+<body>
+
+    <p id="dataHora"></p>
+    <p style="text-align:center;">Cadastro de Cliente</p>
+
+    <h1>Informações Pessoais</h1>
+
+    <form>
+
+        <fieldset>
+            <legend>Cadastro do Cliente</legend>
+
+            Nome:
+            <input type="text" placeholder="Digite o nome do cliente" size="50">
+            <br><br>
+
+            Idade:
+            <input type="number" placeholder="Digite a idade">
+            <br><br>
+
+            Endereço:<br>
+
+            <input type="text" placeholder="Digite o endereço" size="80">
+            <br><br>
+
+            Cidade:
+            <input type="text" placeholder="Digite a cidade" size="40">
+            <br><br>
+
+            <label>Estado:</label>
+
+<select>
+    <option value="">Selecione</option>
+
+    <option value="AC">Acre</option>
+    <option value="AL">Alagoas</option>
+    <option value="AP">Amapá</option>
+    <option value="AM">Amazonas</option>
+    <option value="BA">Bahia</option>
+    <option value="CE">Ceará</option>
+    <option value="DF">Distrito Federal</option>
+    <option value="ES">Espírito Santo</option>
+    <option value="GO">Goiás</option>
+    <option value="MA">Maranhão</option>
+    <option value="MT">Mato Grosso</option>
+    <option value="MS">Mato Grosso do Sul</option>
+    <option value="MG">Minas Gerais</option>
+    <option value="PA">Pará</option>
+    <option value="PB">Paraíba</option>
+    <option value="PR">Paraná</option>
+    <option value="PE">Pernambuco</option>
+    <option value="PI">Piauí</option>
+    <option value="RJ">Rio de Janeiro</option>
+    <option value="RN">Rio Grande do Norte</option>
+    <option value="RS">Rio Grande do Sul</option>
+    <option value="RO">Rondônia</option>
+    <option value="RR">Roraima</option>
+    <option value="SC">Santa Catarina</option>
+    <option value="SP">São Paulo</option>
+    <option value="SE">Sergipe</option>
+    <option value="TO">Tocantins</option>
+</select>
+<br><br>
+
+            CEP:
+            <input type="number" placeholder="XXXXX-XXX">
+            <br><br>
+
+            Tel/Res:
+            <input type="text" placeholder="99 99999-9999">
+            <br><br>
+
+            Tel/Cel:
+            <input type="text" placeholder="99 99999-9999">
+            <br><br>
+
+            Email:<br>
+            <input type="text" name="email" placeholder="Email" required>
+            <br><br>
+
+            <input type="submit" value="Enviar">
+
+        </fieldset>
+
+    </form>
+
+    <br>
+    <a href="index.html">Voltar ao menu</a>
+<script>
+        function atualizarDataHora() {
+            const agora = new Date();
+
+            const data = agora.toLocaleDateString('pt-BR');
+            const hora = agora.toLocaleTimeString('pt-BR', {
+                hour: '2-digit',
+                minute: '2-digit'
+            });
+
+            document.getElementById("dataHora").innerHTML = data + ", " + hora;
+        }
+
+        atualizarDataHora();
+        setInterval(atualizarDataHora, 1000); 
+    </script>
+
+</body>
+</html>
